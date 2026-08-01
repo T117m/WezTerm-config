@@ -75,8 +75,9 @@ config.colors = {
 }
 
 -- config.font = wezterm.font('Old English Text MT', { weight = 'Bold' })
-config.font = wezterm.font('Cascadia Code')
+-- config.font = wezterm.font('Cascadia Code')
 -- config.font = wezterm.font('Departure Mono')
+config.font = wezterm.font('Go Mono')
 
 config.window_padding = {
     left = 0,
@@ -84,5 +85,7 @@ config.window_padding = {
     top = '0.25cell',
     bottom = 0,
 }
+
+config.default_cursor_style = 'SteadyUnderline'
 
 return config
